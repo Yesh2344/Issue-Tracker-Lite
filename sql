@@ -11,3 +11,4 @@ CREATE TABLE IF NOT EXISTS issues (
 -- INSERT INTO issues (title, description, priority, assignee_id, status) VALUES
 -- ('Fix login bug', 'Users cannot log in after password reset.', 'High', 1, 'Open');
 
+
