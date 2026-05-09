@@ -12,3 +12,4 @@ CREATE TABLE IF NOT EXISTS issues (
 -- ('Fix login bug', 'Users cannot log in after password reset.', 'High', 1, 'Open');
 
 
+
